@@ -11,5 +11,5 @@ VSCode libraries:
 * PathPlanner: https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib.json
 * Pheonix6(motorcontrollers): https://maven.ctr-electronics.com/release/com/ctre/phoenix6/latest/Phoenix6-frc2025-beta-latest.json
 * photonlib: https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json
-* PWF: https://www.playingwithfusion.com/frc/playingwithfusion2023.json
+* PWF: https://www.playingwithfusion.com/frc/playingwithfusion2024.json
 * REVLib: https://software-metadata.revrobotics.com/REVLib-2024.json
