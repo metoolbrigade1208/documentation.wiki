@@ -2,8 +2,7 @@
 * Understand it ourselves first
 2. Hands-On Practice
 3. Bring a meter stick
-4a. Have them draw their favorite shape
-4b. Print out the arena and have them go to designated locations.
+4. Have them draw their favorite shape / Print out the arena and have them go to designated locations.
 5. Read the packet
 6. Make basic rules
 7. Make sure space is figured out
