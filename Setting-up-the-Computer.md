@@ -1,6 +1,6 @@
 # Install:
 ## Required for programming
-* WPI installer(VSCode): https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html
+* WPI installer(VSCode): https://www.bing.com/ck/a?!&&p=33d4cebd6a8c9307d23b6671a1f3bf2ae760cc9fc9bc79795818e37138b89599JmltdHM9MTc2ODAwMzIwMA&ptn=3&ver=2&hsh=4&fclid=3b6a4521-a230-63db-0bb6-5070a351622b&psq=wpilib+2026&u=a1aHR0cHM6Ly93cGlsaWIub3JnL2Jsb2cvMjAyNi1raWNrb2ZmLXJlbGVhc2Utb2Ytd3BpbGli
 * Git 64-bit: https://git-scm.com/downloads
 ## Required for competition computer
 * Phoenix Tuner X: https://apps.microsoft.com/detail/9nvv4pwdw27z
