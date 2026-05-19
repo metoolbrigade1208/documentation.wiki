@@ -23,7 +23,7 @@
 |---|---|---|
 | RoboRio v1 | 30EE83C | |
 | RoboRio v2 | ? | Curry | 
-| OrangePi5 | ? | Damaged ports |
+| OrangePi5 | 2023101600100599 | Damaged ports |
 | OrangePi5 | ? | Curry | 
 | Rubik Pi 3 | NG56SU21006B | New |
 | Meta Quest 3 | ? | | 
@@ -35,4 +35,6 @@
 | GameSir G7 | 12411940021505 | num on DPad |
 | GameSir G7 | 12411940021495 | |
 | Logitech F310 | N/A | 5X |
+| PowerA XBOX | N/A | 1x |
+| Minecraft XBOX | n/a | 1x |
 
