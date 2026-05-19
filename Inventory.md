@@ -38,3 +38,17 @@
 | PowerA XBOX | N/A | 1x |
 | Minecraft XBOX | n/a | 1x |
 
+# Other
+
+| Type | Serial Number | Note |
+|---|---|---|
+| Monitor | 3CQ2510BXF |  |
+| Rory Laptop Charger | N/A | Blue Tip |
+| Mortimor Laptop Charger | 8SGX21J75537D1SG| Black Tip |
+| Thinkpad Laptop Charger | N/A | Yellow tip |
+| Malviks Laptop Charger | N/A | Blue Tip |
+| Thoth Laptop Charger | N/A | Biggest Charger |
+| Label Maker | N/A | Need app |
+| Lenovo USBC Charger | N/A | 65W |
+| Lenovo USBC Charger | N/A | 40W |
+ 
