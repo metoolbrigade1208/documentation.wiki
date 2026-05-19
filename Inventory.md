@@ -26,7 +26,7 @@
 | OrangePi5 | 2023101600100599 | Damaged ports |
 | OrangePi5 | ? | Curry | 
 | Rubik Pi 3 | NG56SU21006B | New |
-| Meta Quest 3 | ? | | 
+| Meta Quest 3 | 2G97C5ZH5405Ms | | 
 
 # Gamepad
 
